@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crafts By Elegance | Luxury Interior Design India</title>
+    
+    <!-- SEO & Meta Tags -->
+    <meta name="description" content="Ultra-premium luxury interior design for Indian homes, villas, and commercial spaces. Elevate your living with Crafts By Elegance.">
+    
+    <!-- Premium Fonts: Playfair Display (Editorial) & Manrope (Modern Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (via CDN for rapid deployment) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            beige: '#F5F4F0',
+                            sand: '#E6E2D8',
+                            ivory: '#FAF9F6',
+                            walnut: '#4A3B32',
+                            charcoal: '#222222',
+                            gold: '#C5A880',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Manrope', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- GSAP for Cinematic Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <style>
+        /* Custom Utilities & Smoothness */
+        body { background-color: #FAF9F6; color: #222222; overflow-x: hidden; }
+        .hero-overlay { background: linear-gradient(to bottom, rgba(34,34,34,0.3) 0%, rgba(34,34,34,0.7) 100%); }
+        .image-hover-zoom:hover img { transform: scale(1.05); }
+        .image-hover-zoom img { transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1); }
+        
+        /* Custom Scrollbar for Luxury Feel */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #F5F4F0; }
+        ::-webkit-scrollbar-thumb { background: #C5A880; border-radius: 4px; }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-brand-gold selection:text-white">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 py-6 px-8 flex justify-between items-center text-white mix-blend-difference">
+        <div class="text-2xl font-serif font-semibold tracking-wide cursor-pointer">
+            Crafts By Elegance.
+        </div>
+        <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest font-medium">
+            <a href="#about" class="hover:text-brand-gold transition-colors">Story</a>
+            <a href="#services" class="hover:text-brand-gold transition-colors">Expertise</a>
+            <a href="#portfolio" class="hover:text-brand-gold transition-colors">Portfolio</a>
+            <a href="#contact" class="hover:text-brand-gold transition-colors">Contact</a>
+        </div>
+        <a href="#contact" class="hidden md:block border border-white/50 px-6 py-2 rounded-full text-sm uppercase tracking-widest hover:bg-white hover:text-brand-charcoal transition-all duration-300">
+            Book Consultation
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+        <!-- Background Image (Simulating Video Background for stability) -->
+        <div class="absolute inset-0 w-full h-full">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=2574&auto=format&fit=crop" alt="Luxury Interior" class="w-full h-full object-cover scale-105" id="hero-img">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto mt-20">
+            <h1 id="hero-title" class="text-5xl md:text-7xl lg:text-8xl font-serif text-white leading-tight mb-6 opacity-0 translate-y-10">
+                Designing <i class="text-brand-gold">Aspirations.</i> <br>Crafting Elegance.
+            </h1>
+            <p id="hero-subtitle" class="text-white/80 text-lg md:text-xl font-light tracking-wide max-w-2xl mx-auto mb-10 opacity-0 translate-y-10">
+                An international standard of luxury interior design, tailored for the modern Indian lifestyle. We transform spaces into cinematic experiences.
+            </p>
+            <div id="hero-cta" class="opacity-0 translate-y-10">
+                <a href="#portfolio" class="bg-brand-gold text-white px-10 py-4 rounded-full text-sm uppercase tracking-widest hover:bg-brand-walnut transition-all duration-500 shadow-[0_0_20px_rgba(197,168,128,0.3)]">
+                    Explore The Extraordinary
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Storytelling Intro -->
+    <section id="about" class="py-32 px-8 bg-brand-beige">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 items-center">
+            <div class="w-full md:w-1/2 gs_reveal gs_reveal_fromLeft">
+                <h2 class="text-brand-gold text-sm uppercase tracking-widest mb-4">Our Philosophy</h2>
+                <h3 class="text-4xl md:text-5xl font-serif text-brand-charcoal leading-snug mb-6">
+                    We don't just furnish rooms. We script lifestyles.
+                </h3>
+                <p class="text-brand-charcoal/70 text-lg font-light leading-relaxed mb-8">
+                    Rooted in Indian heritage but engineered for global luxury, Crafts By Elegance brings a curated, architectural approach to interior design. Every material, shadow, and texture is chosen to evoke emotion and create a sanctuary of sophistication.
+                </p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Signature_Placeholder.png" alt="Founder Signature" class="h-12 opacity-60 mix-blend-multiply">
+            </div>
+            <div class="w-full md:w-1/2 relative gs_reveal gs_reveal_fromRight">
+                <div class="aspect-[4/5] overflow-hidden rounded-sm image-hover-zoom">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=2680&auto=format&fit=crop" alt="Details" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-10 -left-10 bg-white p-8 shadow-2xl hidden md:block">
+                    <p class="text-5xl font-serif text-brand-gold mb-2">10+</p>
+                    <p class="text-xs uppercase tracking-widest text-brand-charcoal">Years of Excellence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="py-32 px-8 bg-brand-charcoal text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20 gs_reveal">
+                <h2 class="text-brand-gold text-sm uppercase tracking-widest mb-4">Our Expertise</h2>
+                <h3 class="text-4xl md:text-5xl font-serif">Curated Design Solutions</h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-white/10 pt-8">
+                <!-- Service 1 -->
+                <div class="group cursor-pointer gs_reveal">
+                    <div class="overflow-hidden aspect-[3/4] mb-6">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000">
+                    </div>
+                    <h4 class="text-2xl font-serif mb-2 group-hover:text-brand-gold transition-colors">Luxury Villas</h4>
+                    <p class="text-white/60 font-light text-sm">Bespoke architectural interiors for sprawling estates, blending grandeur with intimacy.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="group cursor-pointer gs_reveal md:mt-16">
+                    <div class="overflow-hidden aspect-[3/4] mb-6">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=2600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000">
+                    </div>
+                    <h4 class="text-2xl font-serif mb-2 group-hover:text-brand-gold transition-colors">Premium Apartments</h4>
+                    <p class="text-white/60 font-light text-sm">Maximizing space and luxury in urban high-rises with smart, elegant layouts.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="group cursor-pointer gs_reveal">
+                    <div class="overflow-hidden aspect-[3/4] mb-6">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2569&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000">
+                    </div>
+                    <h4 class="text-2xl font-serif mb-2 group-hover:text-brand-gold transition-colors">Commercial & Office</h4>
+                    <p class="text-white/60 font-light text-sm">Dynamic, ergonomic, and aesthetic workspaces that inspire productivity and brand prestige.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation CTA -->
+    <section id="contact" class="py-32 px-8 bg-brand-ivory">
+        <div class="max-w-4xl mx-auto text-center gs_reveal">
+            <h2 class="text-4xl md:text-6xl font-serif text-brand-charcoal mb-6">Ready to transform your space?</h2>
+            <p class="text-brand-charcoal/70 mb-10 text-lg">Book an exclusive design consultation with our master architects and interior stylists.</p>
+            
+            <form class="flex flex-col md:flex-row gap-4 justify-center">
+                <input type="text" placeholder="Your Name" class="px-6 py-4 bg-transparent border border-brand-charcoal/20 rounded-none focus:outline-none focus:border-brand-gold w-full md:w-64 font-light">
+                <input type="email" placeholder="Email Address" class="px-6 py-4 bg-transparent border border-brand-charcoal/20 rounded-none focus:outline-none focus:border-brand-gold w-full md:w-64 font-light">
+                <button class="bg-brand-charcoal text-white px-10 py-4 uppercase tracking-widest text-sm hover:bg-brand-gold transition-colors">
+                    Request Call
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-walnut text-white pt-20 pb-10 px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-1 md:col-span-2">
+                <div class="text-3xl font-serif font-semibold tracking-wide mb-6">Crafts By Elegance.</div>
+                <p class="text-white/60 font-light max-w-sm">Elevating Indian interiors to international standards of luxury, one space at a time.</p>
+            </div>
+            <div>
+                <h5 class="uppercase tracking-widest text-sm text-brand-gold mb-4">Explore</h5>
+                <ul class="space-y-3 font-light text-white/70">
+                    <li><a href="#" class="hover:text-white transition-colors">Projects</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Journal</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="uppercase tracking-widest text-sm text-brand-gold mb-4">Contact</h5>
+                <ul class="space-y-3 font-light text-white/70">
+                    <li>+91 98765 43210</li>
+                    <li>design@craftsbyelegance.com</li>
+                    <li>Bengaluru, Karnataka, India</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center text-white/40 text-xs font-light border-t border-white/10 pt-8">
+            &copy; 2026 Crafts By Elegance. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Widget -->
+    <a href="#" class="fixed bottom-8 right-8 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform z-50 flex items-center justify-center">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 0C5.385 0 0 5.386 0 12.031c0 2.122.553 4.184 1.6 6.002L.21 24l6.136-1.594A11.97 11.97 0 0012.031 24c6.645 0 12.031-5.385 12.031-12.031S18.676 0 12.031 0zm5.733 17.202c-.237.669-1.385 1.258-1.921 1.341-.535.082-1.255.151-2.073-.13-2.617-.905-4.298-3.568-4.428-3.74-.131-.173-1.055-1.408-1.055-2.687 0-1.28.665-1.91.902-2.17.237-.26.516-.326.688-.326.172 0 .344 0 .495.008.163.008.38-.063.593.456.215.518.73 1.782.795 1.912.065.131.108.283.022.456-.086.173-.131.283-.261.434-.131.152-.27.327-.39.456-.131.13-.268.273-.122.525.145.253.647 1.074 1.391 1.737.957.854 1.758 1.121 2.016 1.251.258.13.409.108.56-.064.151-.173.647-.751.819-1.01.173-.26.345-.217.581-.131.237.087 1.5.707 1.758.837.258.13.431.195.495.304.065.109.065.632-.172 1.301z"/></svg>
+    </a>
+
+    <!-- Scripts for Animations -->
+    <script>
+        // Register GSAP ScrollTrigger
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hero Load Animations
+        const tl = gsap.timeline();
+        tl.to("#hero-img", { scale: 1, duration: 2, ease: "power2.out" })
+          .to("#hero-title", { y: 0, opacity: 1, duration: 1, ease: "power3.out" }, "-=1.5")
+          .to("#hero-subtitle", { y: 0, opacity: 1, duration: 1, ease: "power3.out" }, "-=1.2")
+          .to("#hero-cta", { y: 0, opacity: 1, duration: 1, ease: "power3.out" }, "-=1.0");
+
+        // Scroll Animations for Elements
+        function animateFrom(elem, direction) {
+            direction = direction || 1;
+            var x = 0, y = direction * 100;
+            if(elem.classList.contains("gs_reveal_fromLeft")) { x = -100; y = 0; } 
+            else if (elem.classList.contains("gs_reveal_fromRight")) { x = 100; y = 0; }
+            elem.style.transform = "translate(" + x + "px, " + y + "px)";
+            elem.style.opacity = "0";
+            gsap.fromTo(elem, {x: x, y: y, autoAlpha: 0}, {
+                duration: 1.25, x: 0, y: 0, autoAlpha: 1, 
+                ease: "expo", overwrite: "auto"
+            });
+        }
+
+        function hide(elem) { gsap.set(elem, {autoAlpha: 0}); }
+
+        gsap.utils.toArray(".gs_reveal").forEach(function(elem) {
+            hide(elem);
+            ScrollTrigger.create({
+                trigger: elem,
+                start: "top 85%",
+                onEnter: function() { animateFrom(elem) }, 
+                onEnterBack: function() { animateFrom(elem, -1) },
+                onLeave: function() { hide(elem) }
+            });
+        });
+    </script>
+</body>
+</html>
